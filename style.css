@@ -1,0 +1,32 @@
+h1{
+	font-size:125px;
+	position: fixed;
+	bottom: 0%;
+	margin: 0;
+	z-index:1;
+	font-family:monospace;
+	color:darkorange;
+}
+
+img{
+	width:30%;
+}
+#ugly{
+	width: 30%;
+	position: absolute;
+	top:20%;
+	right:20%;
+}
+#shreck{
+	width: 35%;
+}
+#info{
+	font-size: 30px;
+	margin-top: 10%;
+	margin-bottom: 20%;
+}
+nav{
+	position: fixed;
+	top: 0;
+	right: 0;
+}
